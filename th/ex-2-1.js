@@ -6,9 +6,21 @@
     - เมื่อ Algorithm นี้ทำงาน จะต้องเห็นผลลัพธ์ในโค้ดด้านล่าง
 */
 
-// Start coding here
+function countDogByBreed(breedArray) {
+const result = {}; 
+  for(let breed of breedArray) {
+    if (result[breed]) {
+      result[breed]++;
+    } else {
+      result[breed] = 1;
+    }
+  }
+  return result;
+}
 
-const breedArray1 = [
+
+
+    const breedArray1 = [
     "Beagle",
     "Labrador Retriever",
     "Golden Retriever",

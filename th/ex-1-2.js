@@ -5,7 +5,26 @@
     - เมื่อ Algorithm นี้ทำงาน จะต้องเห็นผลลัพธ์ในโค้ดด้านล่าง        
 */
 
-// Start coding here
+function countNumbers(numbers) {
+    let positive = 0;
+    let negative = 0;
+    let zero = 0;
+    for (let number of numbers) {
+        if (number > 0) {
+            positive ++;
+        } else if (number < 0) {
+            negative ++;
+        } else {
+            zero++;
+        }
+    
+    }
+    return {
+        positive: positive,
+        negative: negative, 
+        zero: zero,
+    }
+}
 
 const numbers1 = [3, -5, 0, 12, -7, 0, 8, 0, 1];
 console.log(countNumbers(numbers1)); // { positive: 4, negative: 2, zero: 3 }
